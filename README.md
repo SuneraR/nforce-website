@@ -100,8 +100,6 @@ Add screenshots of:
 - Home Page
 <img width="2845" height="1539" alt="image" src="https://github.com/user-attachments/assets/4b54d9ad-a962-42f2-a271-4fd6693ce1b0" />
 
-
-- Events Page
 - Admin Dashboard
 - <img width="2836" height="1525" alt="image" src="https://github.com/user-attachments/assets/b9bbb6ef-5139-4847-9152-0d2de87a6885" />
 
